@@ -2,6 +2,8 @@
 
 ![](https://peda.net/kurssitarjottimet/keski-suomi/oy/muut-ohjeet/mhovo/nimet%C3%B6n-4e68:file/photo/97a455b78d93932143b31d3e4c6e9fd2998fd3c6/tutkiminen.png)
 
+##Persoona
+
 * Veikko Väinämöinen
 * Veikko on 24-vuotias tieto- ja viestintätekniikan opiskelija Jyväskylän ammattikorkeakoulussa
 * Veikko opiskelee jo kolmatta vuotta tieto- ja viestintätekniikkaa. Veikko asuu yksin tietokoneensa kanssa noin
