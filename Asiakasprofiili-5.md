@@ -1,5 +1,4 @@
 # Asiakasprofiili 5
-# Asiakasprofiili 5
 
 ![](http://verneri.net/selko/wp-content/uploads/2010/05/sihteeri.jpg)
 
