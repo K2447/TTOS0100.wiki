@@ -37,10 +37,13 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
+* Opiskelijat
+* Opettajat
+* Welho
 
 ## Sidosryhmäkuva (Stakeholder map)
 
+![](https://github.com/K2447/TTOS0100/blob/master/Stakeholder.PNG)
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
