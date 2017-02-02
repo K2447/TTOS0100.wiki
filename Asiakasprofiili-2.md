@@ -6,7 +6,7 @@
 
 * Pekka Pätevä
 * Pekka on 42-vuotias tietotekniikan opettaja Jyväskylän ammattikorkeakoulussa.
-* Työskennellyt JAMK:ssa opettajana seitsemän vuoden ajan. Pekka on kiinnostunut elektroniikasta ja viettää yleensä vapaa-aikansa lukemalla internetistä uusista tietotekniikan saavutuksista. Pekka harrastaa lenkkeilyä ja kuntosalilla käyntiä, aina silloin kun jaksaa. Pekalla on vaimo ja poika lapsi, josta hän haaveilee seuraavan ajan Bill Gatesia opettamalal hänelle intohimoisesti tietotekniikkaa.
+* Työskennellyt JAMK:ssa opettajana seitsemän vuoden ajan. Pekka on kiinnostunut elektroniikasta ja viettää yleensä vapaa-aikansa lukemalla internetistä uusista tietotekniikan saavutuksista. Pekka harrastaa lenkkeilyä ja kuntosalilla käyntiä, aina silloin kun jaksaa. Pekalla on vaimo ja poika lapsi, josta hän haaveilee tietokniikkagurua.
 
 ## Ryhmä/segmentti
 
