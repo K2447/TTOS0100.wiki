@@ -49,7 +49,7 @@
 
 ## Asiakaspolku (Customer Journey)
 
-
+![](https://github.com/K2447/TTOS0100/blob/master/Asiakaspolku.PNG)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
