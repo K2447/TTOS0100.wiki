@@ -1,6 +1,6 @@
 h1# Asiakasprofiili 1 h1# 
 
-![](https://s-media-cache-ak0.pinimg.com/236x/5c/ac/93/5cac93a1efd79e2b7053d6afe9cd7cb6.jpg)
+![](https://peda.net/kurssitarjottimet/keski-suomi/oy/muut-ohjeet/mhovo/nimet%C3%B6n-4e68:file/photo/97a455b78d93932143b31d3e4c6e9fd2998fd3c6/tutkiminen.png)
 
 * Veikko Väinämöinen
 * Veikko on 24-vuotias tieto- ja viestintätekniikan opiskelija Jyväskylän ammattikorkeakoulussa
@@ -12,3 +12,6 @@ h2# Ryhmä/Segmentti #h2
 Pääasiakas
 
 H2# Välineet #H2
+
+Koulussa hänellä on käytössä laajasti erilaisia tietoteknisiä välineitä. Kotonaan hänellä on käytössä tietokone sekä
+viihde-elektroniikkaa, jossa hän käyttää yleensä suoratoistopalveluita.
