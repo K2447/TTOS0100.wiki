@@ -18,23 +18,31 @@
 * [Lähteet]()
 
 ## Johdatus
-
-
+Tilaaja on tehnyt tilauksen, jossa hän pyytää suunniteltavaksi opinnäytetyön arviointityökalun. 
 
 
 ### Palvelukuvaus
+Tilaaja haluaa, automatisoidun ohjelman, jossa opiskelija pääsee jakamaan koulutusvastaavalla hyväksytetyn  opinnäytetyönsä palveluun, jonka kautta ohjaajaopettaja_1 pääsee katselemaan työtä ja lisäämään kommentteja opinnäytetyöstä. Kun opinnäytetyö on tarpeeksi hyvä ohjaajaopettaja_1:lle, siirtyy se ohjaajaopettaja_2 tutkittavaksi, joka kommentoi viimeiset parannusmuutokset työtä koskien. 
 
+Tämän jälkeen kun opiskelija on tehnyt kyseiset muutokset, siirtyy työ arviointi vaiheeseen eli lähetetään linkki jokaisella arvioijalle, jonka takaa löytyy opinnäytetyö (pdf:nä?) joka on voimassa tietyn ajan.(Jokin tarkastus menetelmä, että linkki on lähtenyt oikeille henkilöille?). Työn luettuaan arvioijat käyvät antamassa oman arvionsa työstä työkalua käyttämällä. Kaikki tarvittavat arviot saatua, tekee työkalu koosteen arvioista ja lähettää tiedot eteenpäin lautakunnalle.
 
 
 ### Vaatimusmäärittelytyön tilaaja
-
+Karo
 
 ### Vaatimusmäärittelyn toimittaja
-
-
+Minä?
 
 ## Asiakastarina
+Ohjaajaopettaja_1
 
+Opettajalle tulee tieto ylemmältä taholta, että olisi taas yksi mosa ohjeistettavana opinnäytetyön saralla. Ohjaaja saa viestin isommalta taholta sähköpostin välityksellä, että ketä mosaa tulisi ohjata yms metatietoja. 
+
+Jonkin ajan kuluttua saa ohjaaja viestin järjestelmässä(arviointityökalussa), että olisi yksi opinnäytetyön raakile lueskeltavana. Ohjaaja lukasee työn läpi ja lisää parannuskommentit.
+
+Yllä oleva tapahtuu niin kauan kun työ on valmis annettavaksi toisen ohjaajan haukuttavaksi, tai kun aika loppuu. Ennen tätä vaihetta tekee ohjaaja vielä viimeiset parannnukset ennen työn siirtymistä seuraavalla ohjaajalle. 
+
+Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarpeeksi ja työ siirtyy arvointi vaiheeseen, niin ohjaajaopettaja_1 arvioi vielä työn.  
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 * Opiskelijat
@@ -71,7 +79,7 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![](https://github.com/K2447/TTOS0100/blob/master/UseCase.PNG)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
