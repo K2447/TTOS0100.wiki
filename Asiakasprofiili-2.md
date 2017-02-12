@@ -10,7 +10,7 @@
 
 ## Ryhmä/segmentti
 
-Mahdollinen asiakas.
+Ohjaava opettaja.
 
 ##Välineet
 
