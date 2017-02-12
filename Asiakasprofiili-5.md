@@ -10,7 +10,7 @@
 
 ## Ryhmä/segmentti
 
-Asiakas.
+Ohjaava opettaja 2.
 
 ## Välineet
 
