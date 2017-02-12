@@ -11,7 +11,7 @@ kymmenen neliön itsemurha yksiössä. Veikko harrastaa ohjelmointia vapaa-ajall
 
 ## Ryhmä/Segmentti
 
-Pääasiakas
+Opiskelija.
 
 ## Välineet 
 
