@@ -6,11 +6,11 @@
 
 * Olli Opiskelija.
 * Olli on 22-vuotias insinööri-opiskelija.
-* Olli on opiskellut noin kaksi vuotta Jyväskylän ammattikorkeakoulussa. Olli harrastaa vapaa-ajalla telinevoimistelua ja muuta liikuntaa. Hän asuu KOAS:n vuokralle tarjoamassa kimppakämpässä muiden opiskelijoiden kanssa.  
+* Olli on opiskellut noin kaksi vuotta tieto- ja viestintätekniikkaa Jyväskylän ammattikorkeakoulussa. Olli harrastaa vapaa-ajalla telinevoimistelua ja muuta liikuntaa. Hän asuu KOAS:n vuokralle tarjoamassa kimppakämpässä muiden opiskelijoiden kanssa.  
 
 ## Ryhmä/segmentti
 
-Mahdollinen asiakas.
+Vertaisopiskelija.
 
 ## Välineet
 
