@@ -51,7 +51,7 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://github.com/K2447/TTOS0100/blob/master/Stakeholder.PNG)
+![](https://github.com/K2447/TTOS0100/blob/master/stakeholder.PNG
 
 
 
