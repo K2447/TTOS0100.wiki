@@ -81,7 +81,7 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 ![](https://github.com/K2447/TTOS0100/blob/master/UseCase.PNG)
 
 ## Touchpoint
-#Opiskelija 
+### Opiskelija 
 ![](https://github.com/K2447/TTOS0100/blob/master/TouchpointByOpiskelija2.PNG)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
