@@ -45,11 +45,11 @@ Yllä oleva tapahtuu niin kauan kun työ on valmis annettavaksi toisen ohjaajan 
 Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarpeeksi ja työ siirtyy arvointi vaiheeseen, niin ohjaajaopettaja_1 arvioi vielä työn.  
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-[Opiskelija](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-1)
-[Ohjaaja_1](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-2)
-[Ohjaaja_2](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-5)
-[Vertaiopiskelija](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-4)
-[Welho](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-3)
+[Opiskelija](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-1)  
+[Ohjaaja_1](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-2)  
+[Ohjaaja_2](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-5)  
+[Vertaiopiskelija](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-4)  
+[Welho](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-3)  
 
 ## Sidosryhmäkuva (Stakeholder map)
 
