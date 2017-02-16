@@ -99,13 +99,10 @@ ET02L Järjestelmästä oltava backup tiedostot ja nämä pidettävä ajantasall
 
 ### Tietoturva?
 
-ET01T Järjestelmässä käytettävä aina salattua yhteyttä
-
-ET02T Järjestelmässä oltava kaksiosainen tunnistautumisjärjestelmä
-
-ET03T Järjestelmässä olevat dokumentit oltava myös salattuja
-
-ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
+ET01T Järjestelmässä käytettävä aina salattua yhteyttä  
+ET02T Järjestelmässä oltava kaksiosainen tunnistautumisjärjestelmä  
+ET03T Järjestelmässä olevat dokumentit oltava myös salattuja  
+ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä  
 
 ### Käytettävyys
 
@@ -117,7 +114,7 @@ ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
@@ -149,7 +146,6 @@ ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
@@ -168,7 +164,6 @@ ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
