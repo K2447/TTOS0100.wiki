@@ -45,7 +45,7 @@ Yllä oleva tapahtuu niin kauan kun työ on valmis annettavaksi toisen ohjaajan 
 Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarpeeksi ja työ siirtyy arvointi vaiheeseen, niin ohjaajaopettaja_1 arvioi vielä työn.  
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-![Opiskelija](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-1)
+[Opiskelija](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-1)
 * Opettajat
 * Welho
 
