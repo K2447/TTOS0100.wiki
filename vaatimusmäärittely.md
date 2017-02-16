@@ -60,21 +60,6 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 ![](https://github.com/K2447/TTOS0100/blob/master/Asiakaspolku.PNG)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
@@ -86,62 +71,41 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+TV01 Järjestelmän pitää alkuvaiheessa ilmoittaa jokaiselle osapuolelle ja näiden kuitattava ilmotus
+TV02 Järjestelmän pitää vaatia kirjautumista jokaiselta käyttäjältä
+TV03 Järjestelmän pitää vaatia tallentamaan muutokset kaikkien nähtäväksi
+TV04 Järjestelmän pitää ilmoittaa/muistuttaa jos joku osapuolista jättää tekemättä/unohtaa tehdä vaadittavat toiminpiteet.  
+TV05 Järjestelmään pitää voida määrittää uusi ohjaaja, vertaisopiskelija, KV, jos vanha potkaisee tyhjää tms.
+TV06 Järjestelmän pitää pitää sisällään tarpeeksi tallenustilaa tms. vaadituille dokumenteille
+TV07 Järjestelmän pitää lähettää ilmoitus kaikille osapuolille jos dokumenttia/dokumentteja on muokattu
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
+ET01 Palvelun käytössä, dokumenttien tallennus, oppilaiden/opettajien välisessä kuittauksessa, kommenttien tallennuksessa ei saa mennä yli 15s
+ET02 Pitää toimia eri alustoilla tabletti, puhelin, PC
+ET03 Pitää toimia yleisimmillä selaimilla
+ET04 Järjestelmän pitää pystyä suoriutumaan useasta yhdenaikaisesta yhteydestä
+ET05 Järjestelmään pitää pysty tallentamaan dokumentteja eri tallennusmuodoissa
 
 ### Suorituskyky? (Performance)
 
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
 ### Luotettavuus?
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+ET01L Järjestelmän pitää palautua vikatilasta alle 15min
+ET02L Järjestelmästä oltava backup tiedostot ja nämä pidettävä ajantasalla
 
 
 ### Tietoturva?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+ET01T Järjestelmässä käytettävä aina salattua yhteyttä
+ET02T Järjestelmässä oltava kaksiosainen tunnistautumisjärjestelmä
+ET03T Järjestelmässä olevat dokumentit oltava myös salattuja 
+ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
 
 ### Käytettävyys
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
