@@ -71,6 +71,10 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 ### Opiskelija 
 ![](https://github.com/K2447/TTOS0100/blob/master/TouchpointByOpiskelija2.PNG)
 
+### "Kaikki"
+
+![](https://github.com/K2447/TTOS0100/blob/master/Touchpoint_kokopaske.PNG)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 TV01 Järjestelmän pitää alkuvaiheessa ilmoittaa jokaiselle osapuolelle ja näiden kuitattava ilmotus  
