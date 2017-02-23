@@ -73,9 +73,9 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ### "Kaikki"
 
-![](https://github.com/K2447/TTOS0100/blob/master/touchpoint_kokonaan.png)
+![](https://github.com/K2447/TTOS0100/blob/master/touchpoint_kokonaan.PNG)
 
-<img src="https://github.com/K2447/TTOS0100/blob/master/touchpoint_kokonaan.png" data-canonical-src="https://github.com/K2447/TTOS0100/blob/master/touchpoint_kokonaan.png" width="300" height="400" />
+<img src="https://github.com/K2447/TTOS0100/blob/master/touchpoint_kokonaan.PNG" data-canonical-src="https://github.com/K2447/TTOS0100/blob/master/touchpoint_kokonaan.PNG" width="300" height="400" />
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
