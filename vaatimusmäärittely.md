@@ -73,7 +73,7 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ### "Kaikki"
 
-![](https://github.com/K2447/TTOS0100/blob/master/Touchpoint_kokopaske.PNG)
+![](https://github.com/K2447/TTOS0100/blob/master/touchpoint_kokonaan.PNG)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
