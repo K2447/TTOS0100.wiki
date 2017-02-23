@@ -113,9 +113,7 @@ ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
 
 ## Palvelu MockUp-prototyyppi
 
-
-
-
+### [Prototyyppi](https://www.fluidui.com/editor/live/preview/p_sEMp8hlkNp4BylLXBNyyxUenicChJbcJ.1487258487348) 
 
 
 
@@ -192,7 +190,6 @@ ER-kaavio
 ## Dokumentit, standardit ja lähteet
 
 
-### [Prototyyppi](https://www.fluidui.com/editor/live/preview/p_sEMp8hlkNp4BylLXBNyyxUenicChJbcJ.1487258487348) 
 
 *Lähteet*
 
