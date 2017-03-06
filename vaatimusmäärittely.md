@@ -47,7 +47,7 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 [Ohjaaja_2](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-5)  
 [Vertaiopiskelija](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-4)  
 [Welho](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-3)  
-[EVILHACKER](https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Villainc.svg/200px-Villainc.svg.png)  
+[EVILHACKER](https://github.com/K2447/TTOS0100/wiki/Asiakasprofiili-6)  
 ## Sidosryhmäkuva (Stakeholder map)
 
 ![](https://github.com/K2447/TTOS0100/blob/master/stakeholder.PNG)
