@@ -129,14 +129,3 @@ ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
 | [Kirjautumis ominaisuus](https://github.com/K2447/TTOS0100/wiki/Kirjautumis-ominaisuus) | | |
 | [Arviointi ominaisuus](https://github.com/K2447/TTOS0100/wiki/Arviointi-ominaisuus) | | |
 
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
-
