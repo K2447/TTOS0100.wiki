@@ -127,9 +127,9 @@ ET04T Järjestelmästä ulos lähtevät linkit vanhentuvat ajan myötä
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/K2447/TTOS0100/wiki/Huomautus-ominaisuus) | | |
-| [Ominaisuus 2](https://github.com/K2447/TTOS0100/wiki/Kirjautumis-ominaisuus) | | |
-| [Ominaisuus 3](https://github.com/K2447/TTOS0100/wiki/Arviointi-ominaisuus) | | |
+| [Huomautus ominaisuus](https://github.com/K2447/TTOS0100/wiki/Huomautus-ominaisuus) | | |
+| [Kirjautumis ominaisuus](https://github.com/K2447/TTOS0100/wiki/Kirjautumis-ominaisuus) | | |
+| [Arviointi ominaisuus](https://github.com/K2447/TTOS0100/wiki/Arviointi-ominaisuus) | | |
 
 
 
