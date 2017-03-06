@@ -3,19 +3,16 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
+* [Asiakastarina](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+* [Sidosryhmäkuva](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Asiakaspolku](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
+* [Yleiset toiminnalliset vaatimukset](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Palvelu MockUp](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
+
 
 ## Johdatus
 Tilaaja on tehnyt tilauksen, jossa hän pyytää suunniteltavaksi opinnäytetyön arviointityökalun. 
