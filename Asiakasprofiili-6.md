@@ -5,7 +5,8 @@
 ##Persoona
 
 * XxXHACKERDUDEXxX
-* HACKERDUDE on noin 30-vuotias mies, joka kuluttaa aikansa tietokoneen parissa kalastellen ei niin julkista tietoa kaikilla mahdollisilla keinoilla ja myy tiedot sille kuka tarjoaa eniten. 
+* HACKERDUDE on noin 30-vuotias mies, joka kuluttaa aikansa tietokoneen parissa kalastellen ei niin julkista tietoa kaikilla mahdollisilla keinoilla ja myy tiedot sille kuka tarjoaa eniten.  
+   
 ## Ryhmä
 
 Uhka
