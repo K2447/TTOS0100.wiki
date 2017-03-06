@@ -1,0 +1,2 @@
+Ominaisuus antaa käyttäjän arvioida opinnäytetyön kyseisen version ja kirjoittaa kommentteja työstä. 
+Ominaisuus antaa myös käyttäjälle mahdollisuuden jättää huomautuksen opiskelijalle, opinnäytetyötä koskien.
