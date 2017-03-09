@@ -60,9 +60,9 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
+* [Use case opiskelija & ohjaaja](https://github.com/K2447/TTOS0100/wiki/Use-case-opiskelija-&-ohjaaja)
 
-
-![https://github.com/K2447/TTOS0100/wiki/Use-case-opiskelija-&-ohjaaja](https://github.com/K2447/TTOS0100/blob/master/Usecase_V3.PNG)
+![](https://github.com/K2447/TTOS0100/blob/master/Usecase_V3.PNG)
 
 ## Touchpoint
 ### Opiskelija 
