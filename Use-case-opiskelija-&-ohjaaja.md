@@ -1,4 +1,4 @@
-![](https://github.com/K2447/TTOS0100/blob/master/Usecase_V2.PNG)
+![](https://github.com/K2447/TTOS0100/blob/master/Usecase_V3.PNG)
 
 Oppilas tekee ensimmäisen version opinnäytetyöstä ja lataa sen ohjelmaan. Ohjaajalle tulee järjestelmästä ilmoitus, että hänelle on annettu ohjattava oppilas ja tunnukset järjestelmään.
 
