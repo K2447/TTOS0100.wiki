@@ -66,7 +66,8 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ## Touchpoint
 ### Opiskelija 
-![](https://github.com/K2447/TTOS0100/blob/master/Usecase_V2.PNG)
+
+![](https://github.com/K2447/TTOS0100/blob/master/TouchpointByOpiskelija2.PNG)
 
 ### "Kaikki"
 
