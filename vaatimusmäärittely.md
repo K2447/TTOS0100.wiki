@@ -93,7 +93,7 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 | Id | Vaatimuksen kuvaus | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 |ET01| Palvelun käytössä, dokumenttien tallennus, oppilaiden/opettajien välisessä kuittauksessa, kommenttien tallennuksessa ei saa mennä yli 15s|  
 |ET02| Pitää toimia eri alustoilla tabletti, puhelin, PC|  
 |ET03| Pitää toimia yleisimmillä selaimilla|  
@@ -105,14 +105,14 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ### Luotettavuus?
 | Id | Vaatimuksen kuvaus | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 |ET01L| Järjestelmän pitää palautua vikatilasta alle 15min|
 |ET02L| Järjestelmästä oltava backup tiedostot ja nämä pidettävä ajantasalla|
 
 
 ### Tietoturva?
 | Id | Vaatimuksen kuvaus | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 |ET01T| Järjestelmässä käytettävä aina salattua yhteyttä  |
 |ET02T| Järjestelmässä oltava kaksiosainen tunnistautumisjärjestelmä  |
 |ET03T| Järjestelmässä olevat dokumentit oltava myös salattuja  |
