@@ -77,7 +77,7 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | TV01 | Järjestelmän pitää alkuvaiheessa ilmoittaa jokaiselle osapuolelle ja näiden kuitattava ilmotus   | 
 | TV02 | Järjestelmän pitää vaatia kirjautumista jokaiselta käyttäjältä   |  
 | TV03 | Järjestelmän pitää vaatia tallentamaan muutokset |
