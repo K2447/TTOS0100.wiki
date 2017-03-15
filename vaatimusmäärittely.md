@@ -130,8 +130,8 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
+| Ominaisuus |
+| :-: |
 | [Huomautus ominaisuus](https://github.com/K2447/TTOS0100/wiki/Huomautus-ominaisuus) | | |
 | [Kirjautumis ominaisuus](https://github.com/K2447/TTOS0100/wiki/Kirjautumis-ominaisuus) | | |
 | [Arviointi ominaisuus](https://github.com/K2447/TTOS0100/wiki/Arviointi-ominaisuus) | | |
