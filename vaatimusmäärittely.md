@@ -76,13 +76,19 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-TV01 Järjestelmän pitää alkuvaiheessa ilmoittaa jokaiselle osapuolelle ja näiden kuitattava ilmotus  
-TV02 Järjestelmän pitää vaatia kirjautumista jokaiselta käyttäjältä  
-TV03 Järjestelmän pitää vaatia tallentamaan muutokset kaikkien nähtäväksi  
-TV04 Järjestelmän pitää ilmoittaa/muistuttaa jos joku osapuolista jättää tekemättä/unohtaa tehdä vaadittavat toiminpiteet.    
-TV05 Järjestelmään pitää voida määrittää uusi ohjaaja, vertaisopiskelija, KV, jos vanha potkaisee tyhjää tms.  
-TV06 Järjestelmän pitää pitää sisällään tarpeeksi tallenustilaa tms. vaadituille dokumenteille  
-TV07 Järjestelmän pitää lähettää ilmoitus kaikille osapuolille jos dokumenttia/dokumentteja on muokattu  
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| TV01 | Järjestelmän pitää alkuvaiheessa ilmoittaa jokaiselle osapuolelle ja näiden kuitattava ilmotus   | Mikä osa-alue | Kuka vastaa | 
+| TV02 | Järjestelmän pitää vaatia kirjautumista jokaiselta käyttäjältä   | Mikä osa-alue | Kuka vastaa | 
+| TV03 | Järjestelmän pitää vaatia tallentamaan muutokset | Mikä osa-alue | Kuka vastaa | 
+| TV04 | Järjestelmän pitää ilmoittaa, jos järjestelmässä tapahtuu muutoksia  | Mikä osa-alue | Kuka vastaa | 
+| TV05 | Järjestelmän pitää ilmoittaa/muistuttaa jos joku osapuolista jättää tekemättä/unohtaa tehdä vaadittavat toiminpiteet | Mikä osa-alue | Kuka vastaa | 
+| TV06 |   Järjestelmään pitää voida määrittää uusi ohjaaja, vertaisopiskelija, KV, jos vanha potkaisee tyhjää tms.        |               |             |
+| TV07 |  Järjestelmän pitää pitää sisällään tarpeeksi tallenustilaa tms. vaadituille dokumenteille |
+| TV08 | Järjestelmän pitää lähettää ilmoitus tietyille osapuolille jos dokumenttia/dokumentteja on muokattu          |               |             |
+| TV09 | Järjestelmän pitää poistaa vanhat ei aktiiviset käyttäjät          |               |             |
+| TV10 |Järjestelmässä pitää olla jonkinlainen tukipalvelu           |               |             |
+
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
