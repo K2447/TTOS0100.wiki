@@ -11,6 +11,6 @@
 
 Tilaaja (welho).
 
-##Välineet
+## Välineet
 
 Älypuhelin sekä Macbook-kannettavatietokone.
