@@ -25,7 +25,7 @@ Tämän jälkeen kun opiskelija on tehnyt kyseiset muutokset, siirtyy työ arvio
 
 
 ### Vaatimusmäärittelytyön tilaaja
-Karo
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 Minä?
