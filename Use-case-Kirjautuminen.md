@@ -7,10 +7,10 @@ Käyttjä kirjautuu palveluun
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
 
 
-###Laatija	Veerti Pekonniemi.
+### Laatija	Veerti Pekonniemi.
 
   * Päiväys 23.03 
-  * Versip 0.99
+  * Versio 0.99
   * Prosessi	Kirjautuminen.
 
 	
