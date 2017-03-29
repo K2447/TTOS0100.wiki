@@ -10,15 +10,15 @@
 
 ### Testin kuvaus
 
-esim 1: Tarkistetaan että arviointi kirjautuu järjestelmään
+ 1: Tarkistetaan että arviointi kirjautuu järjestelmään
 
-esim 2: Testataan että arviointi näkyy vaadittaville käyttäjille.
+ 2: Testataan että arviointi näkyy vaadittaville käyttäjille.
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että annettu arvio jää järjestelmään ja että se on oikein.
+ 1: Tarkistetaan, että annettu arvio jää järjestelmään ja että se on oikein.
 
-esim2: Tarkistetaan, että arviointi näkyy järjestelmässä vaadittaville käyttäjille.
+ 2: Tarkistetaan, että arviointi näkyy järjestelmässä vaadittaville käyttäjille.
 
 ### Linkit
 
@@ -33,7 +33,7 @@ esim2: Tarkistetaan, että arviointi näkyy järjestelmässä vaadittaville käy
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
+ 1:
 Toista seuraavat testiaskeleet
 
 | Testiaskel | Odotettu tulos |
@@ -47,20 +47,20 @@ Toista seuraavat testiaskeleet
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Arvion rekisteröimiseen kuluva aika ei ylitä viittä minuuttia
- * *Huomioi:* esim. Arviointi on oikea
+ * *Huomio* Arvion rekisteröimiseen kuluva aika ei ylitä viittä minuuttia
+ * *Huomioi:* Arviointi on oikea
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
+ 1:
  - Arviointi onnistui
 
-esim 2:
+ 2:
  - Järjestelmässä ei ole arvioimattomia töitä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
+ 1:
 
 PASS Arviointi onnistui
 
