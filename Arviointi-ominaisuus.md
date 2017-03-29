@@ -1,5 +1,3 @@
-Ominaisuus antaa käyttäjän arvioida opinnäytetyön kyseisen version ja kirjoittaa kommentteja työstä. 
-Ominaisuus antaa myös käyttäjälle mahdollisuuden jättää huomautuksen opiskelijalle, opinnäytetyötä koskien.
 
 
 # Ominaisuus Arviointi ominaisuus
@@ -7,9 +5,9 @@ Ominaisuus antaa myös käyttäjälle mahdollisuuden jättää huomautuksen opis
 * Ominaisuuden vastuuhenkilö: Veerti Pekonniemi
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
-Ominaisuus antaa käyttäjän arvioida opinnäytetyön kyseisen version ja kirjoittaa kommentteja työstä. 
+Ominaisuus antaa käyttäjän arvioida opiskelijan jättämän opinnäytetyön kyseisen version. 
 
-Ominaisuus antaa myös käyttäjälle mahdollisuuden jättää huomautuksen opiskelijalle, opinnäytetyötä koskien.
+
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
