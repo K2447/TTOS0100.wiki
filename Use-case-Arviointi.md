@@ -38,7 +38,6 @@ Ohjaaja arvioi opinnäytetyön
 ### Poikkeukset
  
    * P1	
-
 Käyttäjällä ei ole oikeuksia arvioida työtä. 
 
 
