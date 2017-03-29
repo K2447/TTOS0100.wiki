@@ -28,7 +28,7 @@ Tämän jälkeen kun opiskelija on tehnyt kyseiset muutokset, siirtyy työ arvio
 Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
-Minä?
+Veerti Pekonniemi
 
 ## Asiakastarina
 Ohjaajaopettaja_1
