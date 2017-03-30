@@ -33,7 +33,7 @@
 
 ### Testiaskeleet (Test Steps)
 
- 1:
+
 Toista seuraavat testiaskeleet
 
 | Testiaskel | Odotettu tulos |
@@ -46,7 +46,6 @@ Toista seuraavat testiaskeleet
 
 ### Huomioitava testin aikana
 
-esim
  * *Huomio* Arvion rekisteröimiseen kuluva aika ei ylitä viittä minuuttia
  * *Huomioi:* Arviointi on oikea
 
