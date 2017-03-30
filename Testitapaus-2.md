@@ -22,8 +22,8 @@
 
 ### Linkit
 
-  * Vaatimus: [XXXXXX]() 
-  * Käyttötapaus: [XXXXXX]()
+  * Vaatimus: []() 
+  * Käyttötapaus: [Use case Kirjautuminen](https://github.com/K2447/TTOS0100/wiki/Use-case-Kirjautuminen)
   * Ominaisuus: [Arviointi ominaisuus](https://github.com/K2447/TTOS0100/wiki/Use-case-Arviointi)
 
 ### Alkutilanne (Pre-state): 
