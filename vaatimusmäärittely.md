@@ -94,7 +94,7 @@ Myöhemmässä vaiheessa, siis kun ohjaajaopettaja_2 on läksyttänyt mosaa tarp
 | TV07 |  Järjestelmän pitää pitää sisällään tarpeeksi tallenustilaa tms. vaadituille dokumenteille |
 | TV08 | Järjestelmän pitää lähettää ilmoitus tietyille osapuolille jos dokumenttia/dokumentteja on muokattu          |               |             |
 | TV09 | Järjestelmän pitää poistaa vanhat ei aktiiviset käyttäjät          |               |             |
-| TV10 |Järjestelmässä pitää olla jonkinlainen tukipalvelu           |               |             |
+| TV10 | Käyttäjän tulee saada yhteys helpdeskiin          |               |             |
 
 
 
