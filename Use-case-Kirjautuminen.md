@@ -36,7 +36,6 @@ Käyttjä kirjautuu palveluun
 ### Poikkeukset
  
    * P1	
-
 Tunnukset ovat väärin. 
 
 
