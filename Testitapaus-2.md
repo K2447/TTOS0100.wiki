@@ -22,7 +22,7 @@
 
 ### Linkit
 
-  * Vaatimus: []() 
+  * Vaatimus: [Vaatimukset](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) 
   * Käyttötapaus: [Use case Kirjautuminen](https://github.com/K2447/TTOS0100/wiki/Use-case-Kirjautuminen)
   * Ominaisuus: [Arviointi ominaisuus](https://github.com/K2447/TTOS0100/wiki/Use-case-Arviointi)
 
