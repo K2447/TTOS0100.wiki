@@ -13,4 +13,4 @@ Tunnukset poistuvat käytöstä tietyn aikamääreen kuluttua tai kun opinnäyte
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/K2447/TTOS0100/wiki/Testitapaus-2)  | Use Case 1  |  | 
+| [Testitapaus 1](https://github.com/K2447/TTOS0100/wiki/Testitapaus-2)  | [Use case]( https://github.com/K2447/TTOS0100/wiki/Use-case-Kirjautuminen) |  | 
