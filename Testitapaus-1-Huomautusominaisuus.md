@@ -22,8 +22,8 @@ esim2: Tarkistetaan, että järjestelmä osaa lähettää huomautuksen käyttäj
 
 ### Linkit
 
-  * Vaatimus: [XXXXXX]() 
-  * Käyttötapaus: [XXXXXX]()
+  * Vaatimus: [Vaatimukset](https://github.com/K2447/TTOS0100/wiki/vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) 
+  * Käyttötapaus: []()
   * Ominaisuus: [Huomautus ominaisuus]()
 
 ### Alkutilanne (Pre-state): 
